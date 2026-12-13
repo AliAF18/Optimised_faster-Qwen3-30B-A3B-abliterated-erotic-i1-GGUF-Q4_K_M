@@ -1,0 +1,6 @@
+# Never commit model weights to GitHub.
+*.gguf
+*.bin
+*.safetensors
+blobs/
+models/
